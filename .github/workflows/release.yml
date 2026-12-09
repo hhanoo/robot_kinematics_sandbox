@@ -34,6 +34,4 @@ permissions:
 # =============================================================================
 jobs:
   release:
-    uses: hhanoo/github-common/.github/workflows/release-reusable.yml@main
-    with:
-      runner: ubuntu-latest # runner 미지정시 기본값 ubuntu-latest 사용
+    uses: hhanoo/github-common/.github/workflows/release-reusable.yml@v1
